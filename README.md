@@ -16,3 +16,11 @@ From the project directory, create and activate a virtual environment:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
+Install the project dependencies:
+python -m pip install -r requirements.txt
+Run
+streamlit run app.py
+If the streamlit command isn’t found, try:
+python -m streamlit run app.py
+Knowledge base
+The documents in knowledge_base/ are the source material for the chatbot. Add or replace documents there as needed. The app’s ingestion and indexing behavior depends on the implementation in
